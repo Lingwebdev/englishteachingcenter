@@ -1,0 +1,286 @@
+
+:root {
+    --primary: #1e3a5f;
+    --primary-light: #e8f0fa;
+    --background: #f4f7fb;
+    --card: #ffffff;
+    --text: #243247;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* Top navigation */
+
+header {
+    background: var(--primary);
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.header-subtitle {
+    font-size: 16px;
+    margin-top: 6px;
+    color: #dbeafe;
+}
+
+.header-button {
+    background: white;
+    color: var(--primary);
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Main layout */
+
+.container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 30px 5%;
+}
+
+.welcome {
+    margin-bottom: 28px;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+.welcome p {
+    font-size: 20px;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Search */
+
+.search-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 20px;
+    background: white;
+}
+
+#searchInput:focus {
+    outline: 2px solid #93c5fd;
+}
+
+/* Category filters */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.filter-button {
+    padding: 12px 20px;
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    background: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.filter-button.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* Sections */
+
+.section {
+    margin-bottom: 38px;
+    scroll-margin-top: 20px;
+}
+
+.section-title {
+    font-size: 27px;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tool-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Tool cards */
+
+.tool-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 210px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tool-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(30, 58, 95, 0.10);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.tool-icon {
+    font-size: 38px;
+}
+
+.favorite-button {
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    cursor: pointer;
+    color: #94a3b8;
+    padding: 0;
+}
+
+.favorite-button.favorited {
+    color: #f59e0b;
+}
+
+.tool-card h3 {
+    font-size: 25px;
+    margin: 15px 0 8px;
+}
+
+.tool-card p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 20px;
+}
+
+.open-button {
+    margin-top: auto;
+    display: block;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.open-button:hover {
+    background: #294f7b;
+}
+
+/* Recently used */
+
+.recent-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.recent-item {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 17px;
+}
+
+.recent-item:hover {
+    background: var(--primary-light);
+}
+
+.empty-message {
+    font-size: 19px;
+    color: var(--muted);
+    padding: 20px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+    .tool-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .tool-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 29px;
+    }
+
+    .welcome p {
+        font-size: 17px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .container {
+        padding: 22px 4%;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+}

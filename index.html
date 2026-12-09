@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Teaching Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div class="logo">📚 English Teaching Center</div>
+        <div class="header-subtitle">
+            Your classroom teaching tools in one place
+        </div>
+    </div>
+
+    <button class="header-button" id="showAllButton">
+        All Teaching Tools
+    </button>
+</header>
+
+<main class="container">
+
+    <div class="welcome">
+        <h1>Welcome to the Classroom</h1>
+        <p>Select a teaching tool to begin.</p>
+    </div>
+
+    <div class="search-area">
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search teaching tools..."
+            aria-label="Search teaching tools"
+        >
+    </div>
+
+    <div class="filters" id="filters">
+        <button class="filter-button active" data-category="all">
+            All Tools
+        </button>
+        <button class="filter-button" data-category="classroom">
+            Classroom Tools
+        </button>
+        <button class="filter-button" data-category="quiz">
+            English Quiz
+        </button>
+        <button class="filter-button" data-category="reading">
+            Reading
+        </button>
+        <button class="filter-button" data-category="resources">
+            Learning Resources
+        </button>
+        <button class="filter-button" data-category="favorites">
+            ⭐ Favorites
+        </button>
+    </div>
+
+    <section class="section" id="recentSection">
+        <h2 class="section-title">🕒 Recently Used</h2>
+        <div class="recent-list" id="recentList"></div>
+    </section>
+
+    <div id="toolSections"></div>
+
+    <div id="emptyMessage" class="empty-message" hidden>
+        No teaching tools found.
+    </div>
+
+</main>
+
+<footer>
+    English Teaching Center · All your teaching tools in one place
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
