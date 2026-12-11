@@ -69,7 +69,7 @@ const teachingTools = [
         category: "resources",
         icon: "📚",
         url: "https://vocabularylist5.onrender.com/"
-    },
+    }/*,
     {
         id: "filereader45",
         name: "File Reader",
@@ -77,7 +77,7 @@ const teachingTools = [
         category: "resources",
         icon: "📄",
         url: "https://filereader45.onrender.com/"
-    }
+    }*/
 ];
 
 // ==========================================
