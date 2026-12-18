@@ -69,7 +69,16 @@ const teachingTools = [
         category: "resources",
         icon: "📚",
         url: "https://vocabularylist5.onrender.com/"
-    }/*,
+    },
+    {
+        id: "passive voice",
+        name: "passive voice",
+        description: "passive voice.",
+        category: "resources",
+        icon: "📄",
+        url: "https://passivevoiceteaching4.onrender.com/"
+    }
+    /*,
     {
         id: "filereader45",
         name: "File Reader",
