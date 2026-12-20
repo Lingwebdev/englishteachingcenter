@@ -88,11 +88,11 @@ const teachingTools = [
     },
      {
         id: " ",
-        name: "m-vocabulary",
+        name: "moral-vocabulary",
         description: " ",
         category: "resources",
         icon: "📄",
-        url: ""
+        url: "https://moral-vocabulary5.onrender.com"
     }, 
     {
         id: " ",
