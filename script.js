@@ -93,7 +93,8 @@ const teachingTools = [
         category: "resources",
         icon: "📄",
         url: ""
-    } {
+    }, 
+    {
         id: " ",
         name: "non-infi",
         description: " ",
