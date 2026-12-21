@@ -109,6 +109,14 @@ const teachingTools = [
         category: "resources",
         icon: "📄",
         url: "https://englishquiz5.onrender.com"
+    },
+    {
+        id: " ",
+        name: "english dictation",
+        description: " ",
+        category: "resources",
+        icon: "📄",
+        url: "https://english-dictation4.onrender.com"
     }
     
     /*,
