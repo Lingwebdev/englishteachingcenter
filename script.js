@@ -117,6 +117,14 @@ const teachingTools = [
         category: "resources",
         icon: "📄",
         url: "https://english-dictation4.onrender.com"
+    },
+    {
+        id: " ",
+        name: "word by word",
+        description: " ",
+        category: "resources",
+        icon: "📄",
+        url: "https://wordbywordtranslation.onrender.com"
     }
     
     /*,
